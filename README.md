@@ -1,6 +1,6 @@
 # Rapport de Descente sur le Terrain — TP Marketing Digital
 
-Bienvenue sur le dépôt officiel présentant le rapport de descente terrain réalisé dans le cadre du **TP de Marketing Digital**. Ce document regroupe l'équipe participante ainsi que le répertoire complet des **14 commerces et établissements** visités et leurs coordonnées recueillies[span_1](start_span)[span_1](end_span)[span_2](start_span)[span_2](end_span).
+Bienvenue sur le dépôt officiel présentant le rapport de descente terrain réalisé dans le cadre du **TP de Marketing Digital**. Ce document regroupe l'équipe participante ainsi que le répertoire complet des **14 commerces et établissements** visités et leurs coordonnées recueillies.
 
 ---
 
@@ -43,12 +43,8 @@ Bienvenue sur le dépôt officiel présentant le rapport de descente terrain ré
 | 11 | Boutique Glodi | Rue Kin, galerie La Véranda MTB, numéro 13 | 099 838 5738 | Vente de fournitures bureautiques | Homme et femme |
 | 12 | Boutique Fany | Rue Présidentielle, galerie Mbanga, numéro 14 | 099 728 2028 | Vente de pièces de rechange pour tronçonneuse | Homme et dame |
 | 13 | NADEGE COLLECTION | Galerie Delux, numéro 57 | 082 313 2645 | Style dame | Dame |
-| 14 | Boutique Lex | Rue Kin, galerie La Véranda MTB, avenue de Ben, numéro 10 | 089 720 5777 | Quincaillerie | Homme et femme[span_5](start_span)[span_5](end_span)
+| 14 | Boutique Lex | Rue Kin, galerie La Véranda MTB, avenue de Ben, numéro 10 | 089 720 5777 | Quincaillerie | Homme et femme
 
 ---
 
-## Fichiers joints dans le dépôt
-
-* `commerces_visites_coordonnees_mis_a_jour.pdf` — Tableau récapitulatif complet des 14 commerces visités[span_6](start_span)[span_6](end_span)
-* `liste_des_noms.pdf` — Liste officielle des membres de l'équipe[span_7](start_span)[span_7](end_span)
-*
+## Merci pour cette expérience
